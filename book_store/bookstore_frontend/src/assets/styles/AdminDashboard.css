@@ -1,0 +1,131 @@
+/* Admin Dashboard */
+.admin-dashboard {
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.admin-dashboard h2 {
+    text-align: center;
+    font-size: 2.5rem;  /* Tăng kích thước tiêu đề */
+    margin-bottom: 20px;
+}
+
+.filter-container {
+    margin-bottom: 30px;  /* Tăng khoảng cách dưới */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-container h3 {
+    font-size: 1.4rem;  /* Tăng kích thước chữ */
+    margin: 0;
+}
+
+.date-picker {
+    display: flex;
+    gap: 15px;  /* Tăng khoảng cách giữa các input */
+    align-items: center;
+}
+
+.date-picker input {
+    padding: 12px;  /* Tăng padding để input rộng hơn */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 180px;  /* Tăng chiều rộng */
+}
+
+.date-picker button {
+    padding: 12px 18px;  /* Tăng padding */
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.date-picker button:hover {
+    background-color: #45a049;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;  /* Tăng khoảng cách giữa các stat-box */
+    margin-bottom: 30px;
+}
+
+.stat-box {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 20px;  /* Tăng padding */
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.stat-box h3 {
+    font-size: 1.3rem;  /* Tăng kích thước chữ */
+    margin-bottom: 12px;  /* Tăng khoảng cách dưới */
+}
+
+.stat-box p {
+    font-size: 1.8rem;  /* Tăng kích thước chữ */
+    font-weight: bold;
+    color: #333;
+}
+
+.chart-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;  /* Tăng khoảng cách giữa các chart */
+    margin-top: 30px;
+}
+
+.recharts-wrapper {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 25px;  /* Tăng padding */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.recharts-wrapper h3 {
+    text-align: center;
+    font-size: 1.3rem;  /* Tăng kích thước chữ */
+    margin-bottom: 25px;  /* Tăng khoảng cách dưới */
+}
+
+.recharts-wrapper .recharts-responsive-container {
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+    .chart-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .recharts-wrapper {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .date-picker input {
+        width: 140px;  /* Tăng chiều rộng của input */
+    }
+
+    .date-picker button {
+        font-size: 15px;
+        padding: 10px 14px;  /* Tăng padding */
+    }
+
+    .stat-box p {
+        font-size: 1.4rem;  /* Tăng kích thước chữ */
+    }
+}

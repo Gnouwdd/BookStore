@@ -1,0 +1,433 @@
+/* Reset margin và padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  margin-top: 12px;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f4f4;
+}
+
+/* ======= Header ======= */
+header {
+  background-color: #333;
+  color: white;
+  padding: 10px 20px;
+  text-align: left;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======= Nội dung chính ======= */
+.main-content {
+  display: flex;
+  margin-top: 80px;
+  flex: 1;
+}
+
+/* ======= Sidebar ======= */
+/* ======= DANH MỤC (SIDEBAR) ======= */
+.sidebar {
+  margin-right: 20px; /* Tạo khoảng cách giữa sidebar và nội dung */
+
+  
+  width: 250px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  height: auto;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  color: #333;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 8px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 8px 0;
+}
+
+.sidebar ul li button {
+  width: 100%;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border: none;
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.sidebar ul li button:hover {
+  background-color: #007bff;
+  color: white;
+}
+.commitment-section {
+  width: 250px; /* Cùng độ rộng với sidebar */
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 15px; /* Tạo khoảng cách với sidebar */
+  text-align: center;
+}
+
+.commitment-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.commitment-section li {
+  font-size: 14px;
+  margin: 5px 0;
+}
+/* Ẩn thanh cuộn trên Chrome, Safari */
+.sidebar::-webkit-scrollbar {
+  display: none;
+}
+.filter-section {
+  position: absolute;
+  right: 20px; /* Căn sát mép phải */
+  display: flex;
+  align-items: center;
+  margin-top: -20px;
+}
+
+.filter-section label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.filter-section select {
+  padding: 5px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  width: 120px; /* Thu ngắn độ rộng */
+}
+
+/* ======= GIỎ HÀNG ======= */
+.cart-link {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cart-link:hover {
+  background-color: #0056b3;
+}
+
+/* Thêm icon giỏ hàng */
+.cart-link::before {
+  content: "🛒";
+  font-size: 16px;
+}
+
+
+/* ======= Slider ảnh chính ======= */
+.slider {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+  border-radius: 8px;
+  border: 2px solid #333;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  box-sizing: border-box;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Nút điều hướng slider */
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  border: none;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* ======= Danh sách sách ======= */
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ======= Thẻ sách ======= */
+.book-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  width: 250px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Hình ảnh sách */
+.book-card img {
+  width: 100%;
+  height: 60%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Tiêu đề sách */
+.book-card h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin: 10px 0;
+  height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Giá sách */
+.book-card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Button */
+.book-card button {
+  padding: 10px 15px;
+  background-color: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.book-card button:hover {
+  background-color: #555;
+}
+
+/* ======= Slider Sách Mới Ra Mắt ======= */
+/* Phần chứa slider */
+.new-books-section {
+  position: relative;
+  max-width: 1100px; /* Đảm bảo đủ hiển thị 5 sách */
+  margin: 30px auto;
+  text-align: center;
+}
+
+/* Vùng hiển thị slider */
+.new-books-list-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Danh sách sách mới */
+.new-books-list {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  width: 1100px; /* Chỉ hiển thị 5 quyển */
+}
+
+.new-books-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Mỗi quyển sách */
+.new-book-card {
+  flex: 0 0 200px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Hình ảnh sách */
+.new-book-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Tiêu đề sách */
+.new-book-card h4 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 8px;
+}
+
+/* Giá sách */
+.new-book-card p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+/* Nút điều hướng slider */
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+.slider-btn.left {
+  left: 5px;
+}
+
+.slider-btn.right {
+  right: 5px;
+}
+
+.slider-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* ======= Footer ======= */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#search-bar {
+  width: 250px;
+  padding: 10px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#search-bar:focus {
+  border-color: #007bff;
+}
+
+.search-container button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Thêm icon kính lúp */
+.search-container button::before {
+  content: "🔍";
+  font-size: 16px;
+}

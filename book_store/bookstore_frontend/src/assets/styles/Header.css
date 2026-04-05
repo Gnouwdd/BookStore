@@ -1,0 +1,42 @@
+/* BookList.css */
+.header {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+  }
+  h1 {
+    margin-top: 40px;
+  }
+
+  .nav {
+    display: flex;
+    justify-content: space-between; /* Đặt các liên kết và user-info ở hai bên */
+    align-items: center;
+    width: 100%; /* Chiếm hết chiều rộng */
+    gap: 0; /* Loại bỏ khoảng cách giữa các nút */
+
+  }
+  
+  .nav-button {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    height: 100%; /* Chiếm hết chiều rộng */
+    gap: 0; /* Loại bỏ khoảng cách giữa các nút */
+  }
+  
+  .nav-link:hover {
+    text-decoration: underline;
+  }
+  
+  .user-info {
+    margin-left: auto; /* Đẩy phần tử này sang bên phải */
+    color: white;
+  }
+  body {
+    margin-top: 12px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f4f4;
+  }

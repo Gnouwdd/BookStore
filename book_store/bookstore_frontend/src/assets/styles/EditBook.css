@@ -1,0 +1,86 @@
+/* --- Định dạng chung --- */
+.edit-page .container {
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-page h2 {
+  color: #2563eb;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* --- Input và Select --- */
+.edit-page .input-field, 
+.edit-page textarea, 
+.edit-page select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+.edit-page .input-field:focus, 
+.edit-page textarea:focus, 
+.edit-page select:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+/* --- Nút Cập Nhật --- */
+.edit-page .submit-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.edit-page .submit-btn:hover {
+  background: #1d4ed8;
+}
+
+/* --- Ảnh Sách --- */
+.edit-page .cover-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-top: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.edit-page .image-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.edit-page .image-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* --- File Input --- */
+.edit-page .file-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}

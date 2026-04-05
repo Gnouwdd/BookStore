@@ -1,0 +1,53 @@
+.delete-btn {
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .delete-btn.active {
+    font-weight: bold;
+    color: red;
+  }
+  
+  .delete-btn.inactive {
+    font-weight: normal;
+    color: gray;
+    cursor: not-allowed;
+    pointer-events: none; /* Ngừng nhận sự kiện chuột khi trạng thái là inactive */
+  }
+  .status-filter {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .status-filter button {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    transition: 0.3s;
+  }
+  
+  .status-filter button.active {
+    background-color: #007bff;
+    color: white;
+    font-weight: bold;
+  }
+  
+  .status-filter button:hover {
+    background-color: #ddd;
+  }
+  .review-btn {
+    padding: 8px 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .review-btn:hover {
+    background-color: #218838;
+  }
+  
